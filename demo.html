@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        /* this is where our CSS goes */
+    </style>
+</head>
+<body>
+    <h1>Hank</h1>
+    <button id="superFunButton">Super Fun Button</button>
+    <img id="Photo" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTKRP8MBe5GjVdrDqo25LzIkiwViFoGBqqVwO4WNeifGqpurJNM47GmLSn8&s=10" alt="Pug photo">
+
+    <script>
+        const pi = 3.141592;
+        let name = "Hank";
+
+        function exampleFunction() {
+            alert("JavaScript is working!");
+        }
+
+        const superFunButton = document.getElementById("superFunButton");
+        superFunButton.style.backgroundColor = "blue";
+
+        function changePageColor() {
+            document.body.style.backgroundColor = "red";
+        }
+
+        superFunButton.addEventListener("click", changePageColor);
+
+        function playBark() {
+            const barkSound = new Audio("sound/bark.mp3");
+            barkSound.play();
+        }
+
+        
+    </script>
+</body>
+</html>
+
+
+
+

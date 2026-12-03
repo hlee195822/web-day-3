@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>DrumSet</h1>
+    <button id="ChangeColor">Change color</button>
+    <br>
+    <img width="300px"id="BassPhoto" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTKRP8MBe5GjVdrDqo25LzIkiwViFoGBqqVwO4WNeifGqpurJNM47GmLSn8&s=10" alt="Pug photo">
+    <img width="300px"id="SnarePhoto" src="https://www.steveweissmusic.com/cdn/shop/files/pearl-short-fuse-steel-piccolo-snare-13x3-5.jpg?v=1788828456&width=2048">
+    <img width="300px"id="CrashPhoto" src="https://m.media-amazon.com/images/I/71dJL9Bi6GL._AC_UF894,1000_QL80_.jpg">
+    <img width="300px"id="tom-1Photo" src="https://drumcenternh.com/cdn/shop/files/1010045_drum-tec-Jam-3-12x10-Floor-Tom-Pad_1_dd446736-1e1f-468c-ae91-8df984287b7e.webp?v=1721680914">
+    <img width="300px"id="tom-2Photo" src="https://drumcenternh.com/cdn/shop/files/1010045_drum-tec-Jam-3-12x10-Floor-Tom-Pad_1_dd446736-1e1f-468c-ae91-8df984287b7e.webp?v=1721680914">
+    <img width="300px"id="tom-3Photo" src="https://drumcenternh.com/cdn/shop/files/1010045_drum-tec-Jam-3-12x10-Floor-Tom-Pad_1_dd446736-1e1f-468c-ae91-8df984287b7e.webp?v=1721680914">
+    <img width="300px"id="tom-4Photo" src="https://drumcenternh.com/cdn/shop/files/1010045_drum-tec-Jam-3-12x10-Floor-Tom-Pad_1_dd446736-1e1f-468c-ae91-8df984287b7e.webp?v=1721680914">
+ 
+    
+    <script>
+
+
+        function changePageColor() {
+            document.body.style.backgroundColor = "red";
+        }
+         ChangeColor.addEventListener("click", changePageColor);
+
+         function playBass(){
+             const BassSound = new Audio("sounds/kick-bass.mp3");
+            BassSound.play();
+         }
+         const BassPhoto= document.getElementById("BassPhoto")
+         BassPhoto.addEventListener("click" ,playBass);
+
+            function playsnare(){
+             const SnareSound = new Audio("sounds/snare.mp3");
+            SnareSound.play();
+         }
+         const snarePhoto= document.getElementById("SnarePhoto")
+         SnarePhoto.addEventListener("click" ,playsnare);
+
+         function playCrash(){
+             const CrashSound = new Audio("sounds/crash.mp3");
+            CrashSound.play();
+         }
+         const CrashPhoto= document.getElementById("CrashPhoto")
+         CrashPhoto.addEventListener("click" ,playCrash);
+
+
+         function playtom1(){
+             const tomSound = new Audio("sounds/tom-1.mp3");
+            tomSound.play();
+         }
+         const tomPhoto1= document.getElementById("tom-1Photo")
+         tomPhoto1.addEventListener("click" ,playtom1);
+
+
+
+         function playtom2(){
+             const tomSound = new Audio("sounds/tom-2.mp3");
+            tomSound.play();
+         }
+         const tomPhoto2= document.getElementById("tom-2Photo")
+         tomPhoto2.addEventListener("click" ,playtom2);
+
+          function playtom3(){
+             const tomSound = new Audio("sounds/tom-3.mp3");
+            tomSound.play();
+         }
+         const tomPhoto3= document.getElementById("tom-3Photo")
+         tomPhoto3.addEventListener("click" ,playtom3);
+
+
+
+          function playtom4(){
+             const tomSound = new Audio("sounds/tom-4.mp3");
+            tomSound.play();
+         }
+         const tomPhoto4= document.getElementById("tom-4Photo")
+         tomPhoto4.addEventListener("click" ,playtom4);
+
+        
+
+         
+
+          
+         
+
+
+        
+    </script>
+   
+
+
+
+
+
+
+</body>
+</html>
